@@ -1,31 +1,19 @@
 # The MASQUE Proxy
 
-This is the working area for the individual Internet-Draft, "The MASQUE Proxy".
+This is the working area for the MASQUE WG Internet-Draft, "The MASQUE Architecture".
 
-* [Editor's Copy](https://DavidSchinazi.github.io/masque-drafts/#go.draft-schinazi-masque-proxy.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-schinazi-masque-proxy)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-schinazi-masque-proxy)
-* [Compare Editor's Copy to Individual Draft](https://DavidSchinazi.github.io/masque-drafts/#go.draft-schinazi-masque-proxy.diff)
-
-# Previous Work
-
-Multiple drafts were moved from this repository after adoption by the
-[MASQUE Working Group](https://datatracker.ietf.org/wg/masque/documents/).
-
-Most of the protocol work in this repository has since been published as RFCs:
-* [RFC 9297: HTTP Datagrams and the Capsule Protocol](https://www.rfc-editor.org/rfc/rfc9297)
-* [RFC 9298: Proxying UDP in HTTP](https://www.rfc-editor.org/rfc/rfc9298)
-* [RFC 9484: Proxying IP in HTTP](https://www.rfc-editor.org/rfc/rfc9484)
-* [RFC 9729: The Concealed HTTP Authentication Scheme](https://www.rfc-editor.org/rfc/rfc9729)
+* [Editor's Copy](https://ietf-wg-masque.github.io/draft-ietf-masque-architecture/draft-ietf-masque-architecture.html)
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-masque-architecture)
+* [WG Draft](https://datatracker.ietf.org/doc/html/draft-ietf-masque-architecture)
+* [Compare Editor's Copy to Individual Draft](https://ietf-wg-masque.github.io/draft-ietf-masque-architecture/#go.draft-ietf-masque-architecture.diff)
 
 ## Contributing
 
 See the
-[guidelines for contributions](https://github.com/DavidSchinazi/masque-drafts/blob/main/CONTRIBUTING.md).
+[guidelines for contributions](https://github.com/ietf-wg-masque.github.io/draft-ietf-masque-architecture/blob/main/CONTRIBUTING.md).
 
 Contributions can be made by creating pull requests.
 The GitHub interface supports creating pull requests using the Edit (✏) button.
-
 
 ## Command Line Usage
 
