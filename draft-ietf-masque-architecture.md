@@ -1,6 +1,6 @@
 ---
 title: The MASQUE Architecture
-docname: draft-schinazi-masque-proxy-latest
+docname: draft-ietf-masque-architecture-latest
 submissiontype: IETF
 number:
 date:
@@ -11,8 +11,8 @@ keyword:
   - proxy
   - kuzh
 venue:
-  repo: https://github.com/DavidSchinazi/masque-drafts
-  latest: https://davidschinazi.github.io/masque-drafts/draft-schinazi-masque-proxy.html
+  repo: https://github.com/ietf-wg-masque/draft-ietf-masque-architecture
+  latest: https://ietf-wg-masque.github.io/draft-ietf-masque-architecture/draft-ietf-masque-architecture.html
 author:
   -
     ins: D. Schinazi
